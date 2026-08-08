@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables & Secrets
+.env
+.streamlit/secrets.toml
+
+# Databases & Local Stores
+data/
+memory_db/
+vector_store/
+*.db
+*.sqlite
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# OS generated files
+.DS_Store
